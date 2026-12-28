@@ -1,0 +1,5 @@
+docker build -t review-app .
+
+docker run --gpus all -it -p 3000:3000 -p 8000:8000 review-app
+
+docker exec -it [컨테이너 ID] tail -f backend.log
